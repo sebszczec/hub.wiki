@@ -6,3 +6,5 @@ make<br/>
 ./hub<br/>
 
 & enjoy!<br/>
+
+Jenkins is located here: http://94.177.161.113:8080/ <br/>
