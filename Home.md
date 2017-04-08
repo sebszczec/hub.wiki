@@ -4,7 +4,7 @@ In order to play with this code you don't have to setup the environment by yours
 https://hub.docker.com/r/sebszczec/hub/ <br/>
 
 Usage:<br/>
-1. Run the Docker (it will result with a bash shell in environment - `/root folder`) <br/>
+1. Run the Docker (it will result with a bash shell in environment - `/root` folder) <br/>
 `docker run -P -v [path_where_code_is_kept]:/root/repo -t -i sebszczec/hub /bin/bash` <br/>
 
 2. Got to /root/repo folder and clone this git repo (this folder is shared with host system so you can use any IDE you want there) <br/>
