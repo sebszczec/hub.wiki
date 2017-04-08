@@ -1,19 +1,19 @@
 Welcome to the hub wiki!<br/>
 
-In order to play with this code you don't have to setup the environment by yourself, just use the Docker:
-https://hub.docker.com/r/sebszczec/hub/
+In order to play with this code you don't have to setup the environment by yourself, just use the Docker:<br/>
+https://hub.docker.com/r/sebszczec/hub/<br/>
 
-Usage:
-1. Run the Docker (it will result with a bash shell in environment - /root folder)
-docker run -P -v [path_where_code_is_kept]:/root/repo -t -i sebszczec/hub /bin/bash
+Usage:<br/>
+1. Run the Docker (it will result with a bash shell in environment - /root folder)<br/>
+docker run -P -v [path_where_code_is_kept]:/root/repo -t -i sebszczec/hub /bin/bash<br/>
 
-2. Got to /root/repo folder and clone this git repo (this folder is shared with host system so you can use any RAID you want there)
-cd /root/repo
-git clone https://github.com/sebszczec/hub.git
+2. Got to /root/repo folder and clone this git repo (this folder is shared with host system so you can use any RAID you want there)<br/>
+cd /root/repo<br/>
+git clone https://github.com/sebszczec/hub.git<br/>
 
-3. Now is a time for building
-cmake .
-make
+3. Now is a time for building<br/>
+cmake .<br/>
+make<br/>
 
 4. To
 
