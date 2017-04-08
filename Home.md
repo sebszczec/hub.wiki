@@ -16,9 +16,9 @@ cmake .<br/>
 make<br/>
 
 4. You can run: <br/>
-* Unit tests: ./ut <br/>
-* Functional tests ./run_functional_tests.sh <br/>
-* Hub application: ./hub
+ * Unit tests: ./ut <br/>
+ * Functional tests ./run_functional_tests.sh <br/>
+ * Hub application: ./hub
 
 5. Please remember to see settings.cfg file to check the features! <br/>
 
