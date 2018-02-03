@@ -13,19 +13,32 @@ Usage:<br/>
 `make -f makefile.docker build_hub` <br />
 
 4. To run unit tests type: <br />
+`make -f makefile.docker run_ut` <br />
 
+5. To run unit tests with Valgrind checking type: <br />
+`make -f makefile.docker run_vut` <br />
 
-3. Now is a time for building (in `/root/repo/hub` folder) <br/>
+6. To run functional tests type: <br />
+`make -f makefile.docker run_ft` <br />
+
+6. To get code statistics type: <br />
+`make -f makefile.docker generate_cobertura` <br />
+`make -f makefile.docker generate_cloc` <br />
+
+7. You may also use interactive mode: <br/>
+`make -f makefile.docker run_interactive` <br />
+
+Then in container shell type <br />
 `cmake .` <br/>
 `make` <br/>
 
-4. You can run: <br/>
+To run tests: <br/>
 Unit tests: `./ut` <br/>
 Functional tests `./run_functional_tests.sh` <br/>
 Hub application: `./hub`
 
-5. Please remember to see `settings.cfg` file to check the features! <br/>
+Please remember to see `settings.cfg` file to check the features! <br/>
 
-6. enjoy!<br/>
+Enjoy!<br/>
 
 Jenkins is located here: http://94.177.161.113:8080/ <br/>
