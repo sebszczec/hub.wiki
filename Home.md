@@ -3,31 +3,31 @@ Welcome to Hub wiki!<br/>
 In order to play with this code you don't have to setup the environment by yourself, just use the Docker: <br/>
 
 Usage:<br/>
-  0. Install docker :) <br />
+1. Install docker :) <br />
 
-1. Clone this repo: <br />
+2. Clone this repo: <br />
 `git clone https://github.com/sebszczec/hub.git` <br/>
 
-2. Build docker image: <br />
+3. Build docker image: <br />
 `make -f makefile.docker build_docker_image` <br/>
 
-3. To build Hub type: <br />
+4. To build Hub type: <br />
 `make -f makefile.docker build_hub` <br />
 
-4. To run unit tests type: <br />
+5. To run unit tests type: <br />
 `make -f makefile.docker run_ut` <br />
 
-5. To run unit tests with Valgrind checking type: <br />
+6. To run unit tests with Valgrind checking type: <br />
 `make -f makefile.docker run_vut` <br />
 
-6. To run functional tests type: <br />
+7. To run functional tests type: <br />
 `make -f makefile.docker run_ft` <br />
 
-6. To get code statistics type: <br />
+8. To get code statistics type: <br />
 `make -f makefile.docker generate_cobertura` <br />
 `make -f makefile.docker generate_cloc` <br />
 
-7. You may also use interactive mode: <br/>
+9. You may also use interactive mode: <br/>
 `make -f makefile.docker run_interactive` <br />
 
 Then in container shell type <br />
