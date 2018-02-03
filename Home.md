@@ -3,7 +3,7 @@ Welcome to Hub wiki!<br/>
 In order to play with this code you don't have to setup the environment by yourself, just use the Docker: <br/>
 
 Usage:<br/>
-1. Install docker :) <br />
+1. Install Docker :) <br />
 
 2. Clone this repo: <br />
 `git clone https://github.com/sebszczec/hub.git` <br/>
