@@ -7,6 +7,7 @@ Usage:<br/>
 
 2. Clone this repo: <br />
 `git clone https://github.com/sebszczec/hub.git` <br/>
+`cd hub` <br/>
 
 3. Build docker image: <br />
 `make -f makefile.docker build_docker_image` <br/>
