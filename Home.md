@@ -10,7 +10,7 @@ Usage:<br/>
 `cd hub` <br/>
 `export WORKSPACE=<path_hub_folder>` <br />
 
-WARNING! If you work with Docker Toolbox for Windows (where shell is MinGw or CygWin) please add `IS_CYGWIN` at end of makefile statement <br />
+_WARNING! If you work with Docker Toolbox for Windows (where shell is MinGw or CygWin) please add `IS_CYGWIN` at end of makefile statement _<br />
 3. Build docker image: <br />
 `make -f makefile.docker build_docker_image` <br/>
 
