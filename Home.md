@@ -31,7 +31,7 @@ You may also use interactive mode: <br/>
 `make -f makefile.docker run_interactive` <br />
 
 Then in container shell type <br />
-`export $WORKSPACE=\`pwd\``
+`export $WORKSPACE=&#96;pwd&#96;`
 `cmake .` <br/>
 `make` <br/>
 
