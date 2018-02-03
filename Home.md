@@ -32,8 +32,8 @@ You may also use interactive mode: <br/>
 `make -f makefile.docker run_interactive` <br />
 
 Then in container shell type <br />
-`export $WORKSPACE=/root/repo`
-`cd /root/repo`
+`export $WORKSPACE=/root/repo` <br />
+`cd /root/repo` <br />
 `cmake .` <br/>
 `make` <br/>
 
