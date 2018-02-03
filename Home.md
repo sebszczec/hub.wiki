@@ -27,10 +27,11 @@ Usage:<br/>
 `make -f makefile.docker generate_cobertura` <br />
 `make -f makefile.docker generate_cloc` <br />
 
-9. You may also use interactive mode: <br/>
+You may also use interactive mode: <br/>
 `make -f makefile.docker run_interactive` <br />
 
 Then in container shell type <br />
+`export $WORKSPACE=`pwd``
 `cmake .` <br/>
 `make` <br/>
 
