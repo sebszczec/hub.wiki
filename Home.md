@@ -8,7 +8,7 @@ Usage:<br/>
 2. Clone this repo: <br />
 `git clone https://github.com/sebszczec/hub.git` <br/>
 `cd hub` <br/>
-`export WORKSPACE=<path_hub_folder>` <br />
+`export WORKSPACE=<path_to_hub_folder>` <br />
 
 <i>WARNING! If you work with Docker Toolbox for Windows (where shell is MinGw or CygWin) please add `IS_CYGWIN=1` at end of makefile statement</i> <br />
 
