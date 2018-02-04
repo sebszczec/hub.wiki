@@ -50,4 +50,5 @@ Please remember to see `settings.cfg` file to check the features! <br/>
 Enjoy!<br/>
 
 Jenkins is located here: http://94.177.161.113:8080/ <br/>
-[![Build Status](http://94.177.161.113:8080/job/Hub%20Master/badge/icon)](http://94.177.161.113:8080/job/Hub%20Master/)
+Master branch[![Build Status](http://94.177.161.113:8080/job/Hub%20Master/badge/icon)](http://94.177.161.113:8080/job/Hub%20Master/)
+Dev branch[![Build Status](http://94.177.161.113:8080/job/Hub%20Dev/badge/icon)](http://94.177.161.113:8080/job/Hub%20Dev/)
